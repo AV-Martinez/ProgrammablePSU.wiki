@@ -22,8 +22,8 @@ If current limit is exceeded, the red LED above the encoder is lit and the _Out_
 
 ### Further details
 
-* Hardware design
-* Software design
-* Construction
+* [Hardware design](https://github.com/AV-Martinez/ProgrammablePSU/wiki/Hardware-design)
+* [Software design](https://github.com/AV-Martinez/ProgrammablePSU/wiki/Software-design)
+* [Construction](https://github.com/AV-Martinez/ProgrammablePSU/wiki/Construction)
 
 
