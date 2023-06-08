@@ -8,9 +8,9 @@ As in the original design, voltage regulation is accomplished by a MOSFET which 
 
 The DAC is an 8-bit R-2R design. This allows for a very fast response at the expense of a lower resolution which could have been improved via a 12- or 16- bit I2C or SPI unit. Faster response is needed in current limiting mode to minimize output voltage ripple.
 
-The current sensing circuitry (built around the 0.1R 5W resistor and the upper LM358 configured as 10x differential amplifier) follows very much the original design. Current limitation is accomplished by monitoring its output (fed to one of the ADCs in the ATMega328 -- ADCi) and lowering the R-2R DAC setting as needed.
+The current sensing circuitry (built around the 0.1R 5W resistor and the upper LM358 configured as 10x differential amplifier) follows very much the original design. Current limitation is accomplished by monitoring its output (fed to one of the ADCs in the ATMega328 -- _"ADCi"_) and lowering the R-2R DAC setting as needed.
 
-Output voltage is measured by a 51K/20K voltage divider which is fed to one of the ADCs in the ATMega328 (ADCv).
+Output voltage is measured by a 51K/20K voltage divider which is fed to one of the ADCs in the ATMega328 (_"ADCv"_).
 
 Two voltage regulators provide specific voltages to other sections of the circuit:
 
