@@ -6,7 +6,7 @@ This project transforms a 16V 4.5A laptop computer power pack into a variable vo
 
 ### Operation
 
-The 2-line displays _Out_ and _Set_ values for voltage and current:
+The 2-line display shows _Out_ and _Set_ values for voltage and current:
 
 * _Set_ value refers to the selected output voltage or the selected maximum current.
 * _Out_ value refers to the actual volts and amps values measured at the output terminals.
