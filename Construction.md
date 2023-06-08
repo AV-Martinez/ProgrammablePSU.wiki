@@ -6,4 +6,4 @@ Care must be taken due to the high temperature that the MOSFET may reach under h
 
 <img src="https://github.com/AV-Martinez/ProgrammablePSU/blob/main/Images/Backpane%20-%20Melted.jpg" width=300>
 <img src="https://github.com/AV-Martinez/ProgrammablePSU/blob/main/Images/Backpane%20-%20Final%201.jpg" width=300>
-<img src="https://github.com/AV-Martinez/ProgrammablePSU/blob/main/Images/Backpane%20-%20Final%202.jpg" width=300>
+<img src="https://github.com/AV-Martinez/ProgrammablePSU/blob/main/Images/Backpane%20-%20Final%202.jpg" width=600>
