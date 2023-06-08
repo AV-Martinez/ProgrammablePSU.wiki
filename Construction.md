@@ -1,4 +1,4 @@
-Construction is supported on a stripboard. The see-through design is as follows:
+Construction is based on a stripboard. The see-through design is as follows:
 
 ![Stripboard design](https://github.com/AV-Martinez/ProgrammablePSU/blob/main/Docs/Stripboard.png)
 
