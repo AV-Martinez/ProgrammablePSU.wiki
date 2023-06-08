@@ -7,3 +7,11 @@ Care must be taken due to the high temperature that the MOSFET may reach under h
 <img src="https://github.com/AV-Martinez/ProgrammablePSU/blob/main/Images/Backpane%20-%20Melted.jpg" width=300>
 <img src="https://github.com/AV-Martinez/ProgrammablePSU/blob/main/Images/Backpane%20-%20Final%201.jpg" width=300>
 <img src="https://github.com/AV-Martinez/ProgrammablePSU/blob/main/Images/Backpane%20-%20Final%202.jpg" width=600>
+
+### Some construction steps
+
+<img src="https://github.com/AV-Martinez/ProgrammablePSU/blob/main/Images/PCB%20-%20Initial.jpg">
+<img src="https://github.com/AV-Martinez/ProgrammablePSU/blob/main/Images/PCB%20-%20Assembled.jpg">
+<img src="https://github.com/AV-Martinez/ProgrammablePSU/blob/main/Images/Inside%205.jpg">
+
+Additional pictures [here](https://github.com/AV-Martinez/ProgrammablePSU/tree/main/Images). 
