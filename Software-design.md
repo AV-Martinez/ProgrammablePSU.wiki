@@ -1,4 +1,4 @@
-The software can be compiled and uploaded from an adequate Arduino environment.
+The software (available [here](https://github.com/AV-Martinez/ProgrammablePSU/tree/main/Software)) can be compiled and uploaded from an adequate Arduino environment.
 
 Three major classes sit at the core of the software:
 
@@ -6,4 +6,4 @@ Three major classes sit at the core of the software:
 * _HW_, which measures voltage and current values, triggering current limitation when needed.
 * _Program_, in charge of implementing the programming functionality.
 
-The push-button enabled encoder is managed in the _InputDevice_ class. The software controlling the encoder itself is heavily based on the Encoder library available at [https://github.com/PaulStoffregen/Encoder](https://github.com/PaulStoffregen/Encoder).
+The push-button enabled encoder is managed in the _InputDevice_ class. The encoder library at [https://github.com/PaulStoffregen/Encoder](https://github.com/PaulStoffregen/Encoder) has been slightly adapted and included in the software baseline to avoid introducing an extra dependency on the Arduino environment.
