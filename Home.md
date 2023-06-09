@@ -22,10 +22,9 @@ If current limit is exceeded, the red LED above the encoder is lit and the _Out_
 
 ## Serial port
 
-Operation is also possible via the serial port located at the back of the unit. This is the serial menu:
+Operation is also possible via the serial port located at the back of the unit. This is the serial menu which is shown when typing an empty line:
 
-<code>
-Commands:
+<code>Commands:
   setvolts [millivolts]         (5000)
   setamps  [milliamps]          (1000)
   pgm [list|edit|run|stop|help] (stopped)
@@ -45,8 +44,7 @@ Up to 10 programming steps can be defined. Programming mode is initiated by typi
 
 An example of a script to charge a 2.7V supercapacitor at 1000mA:
 
-<code>
-10 setvolts 2700
+<code>10 setvolts 2700
 20 setamps 1000
 30 waitamps < 100
 </code>
@@ -55,8 +53,9 @@ An example of a script to charge a 2.7V supercapacitor at 1000mA:
 
 The calibration procedure is needed to ensure maximum precision in the measured volts and amps values. It requires a resistive load of given max wattage and known ohms. The procedure will cycle through different output voltages asking the user for measured volts and amps values. In summary:
 
-* First step: Connect load and report measured volts and amps across.
-* Second step: Disconnect load and report measured output voltage.
+* First step: Introduce the load's watts and ohms value.
+* Second step: Connect load and report measured volts and amps across.
+* Third step: Disconnect load and report measured output voltage.
 
 ## Further details
 
